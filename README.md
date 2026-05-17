@@ -1,38 +1,64 @@
-# Electricity Theft Detection using AdaBoost
+# ⚡ Electricity Theft Detection System using AdaBoost
 
-## Overview
-This project detects suspicious electricity usage using Machine Learning (AdaBoost).
-
-It helps identify possible electricity theft using smart meter data.
+## 📌 Overview
+This project detects abnormal electricity usage patterns and identifies possible electricity theft using Machine Learning.
 
 ---
 
-## Features
-- Detects abnormal electricity usage
-- Uses AdaBoost (Boosting Algorithm)
-- Simple Streamlit UI
-- Real-world inspired project
+## 🎯 Problem Statement
+Electricity theft causes major losses in power distribution systems.  
+This system helps detect suspicious usage based on consumption patterns.
 
 ---
 
-## Dataset Features
-- Daily Usage
-- Previous Month Usage
-- Night Usage
-- Day Usage
-- Spike Detection
+## 🚀 Features
+- Detect normal vs suspicious electricity usage  
+- Analyze daily, night, and previous usage  
+- Detect sudden spikes in consumption  
+- Simple ML-based prediction system  
 
 ---
 
-## Model
-- Algorithm: AdaBoost Classifier
-- Base Model: Decision Tree (Stump)
-- Evaluation: Accuracy Score
+## 🧠 Algorithm Used
+- AdaBoost Classifier
 
 ---
 
-## How to Run
+## 📊 Input Features
+- Daily Usage  
+- Previous Month Usage  
+- Night Usage  
+- Day Usage  
+- Spike Detection  
 
-### 1. Install dependencies
-```bash
+---
+
+## 🎯 Output
+- Normal Usage  
+- Suspicious Usage (Possible Theft)
+
+---
+
+## 🛠️ Tech Stack
+- Python  
+- Pandas  
+- Scikit-learn  
+- Streamlit  
+- Joblib  
+
+---
+
+## 🚀 How to Run
+
+### Install requirements
 pip install -r requirements.txt
+
+### Train model
+cd model
+python train.py
+
+### Run app
+streamlit run app.py
+
+---
+
