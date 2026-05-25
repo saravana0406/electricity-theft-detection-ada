@@ -12,7 +12,7 @@ st.set_page_config(
 )
 
 # Title
-st.title("⚡ Electricity Theft Detection System")
+st.title("Electricity Theft Detection System")
 
 st.write(
     "AI-powered smart electricity monitoring system using AdaBoost Machine Learning."
